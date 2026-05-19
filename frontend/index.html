@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3DModelHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- 🔥 HEADER -->
+<header class="header">
+    <img src="assets/images/profile.jpg"> 
+  <div class="logo">
+   3DModelHub
+</div>
+
+  <nav class="nav">
+    <select id="categoryFilter">
+      <option value="all">All</option>
+      <option value="free">free</option>
+      <option value="premium">premium</option>
+    </select>
+  </nav>
+
+  <div class="right">
+<div id="downloadCount"></div>
+  <input type="text" id="search" placeholder="Search model...">
+
+  <div id="authBtn"></div>
+
+  <a href="/register" class="register-btn">Register</a>
+
+</div>
+</header>
+
+
+<!-- 🎬 YOUTUBE BANNER -->
+<section class="banner">
+  <a href="https://youtube.com/@LifeInMotionArt" target="_blank">
+    <img src="assets/images/banner.jpg" alt="YouTube Channel">
+  </a>
+</section>
+
+<!-- 📦 MODELS SECTION -->
+<section class="models-section">
+  <h2>Latest Models</h2>
+  <div id="modelsContainer"></div> ✔
+  <div id="pagination" style="text-align:center; margin-top:20px;"></div>
+</section>
+
+
+<!-- 🔻 FOOTER -->
+<footer class="footer">
+
+  <!-- Left -->
+  <div class="footer-left">
+    3DModelHub
+  </div>
+
+  <!-- Center -->
+  <div class="footer-center">
+    <a href="https://youtube.com/@LifeInMotionArt" target="_blank" class="yt-btn">
+    ▶ view models 
+  </a>
+  </div>
+
+  <!-- Right -->
+  <div class="footer-right">
+    <a href="/login.html">Login</a>
+  </div>
+
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
+

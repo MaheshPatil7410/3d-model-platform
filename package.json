@@ -1,0 +1,19 @@
+{
+  "name": "3d-model-platform",
+  "version": "1.0.0",
+  "description": "3D models download website",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "mongoose": "^9.4.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2 style="text-align:center;">Admin Panel - Upload Model</h2>
+<hr>
+<h3>Manage Models</h3>
+<div id="adminList"></div>
+<div style="width:300px; margin:auto;">
+
+  <input type="text" id="name" placeholder="Model Name"><br><br>
+
+  <select id="type">
+    <option value="free">Free</option>
+    <option value="premium">Premium</option>
+  </select><br><br>
+
+  <input type="text" id="thumbnail" placeholder="Thumbnail Path"><br><br>
+
+  <input type="text" id="video" placeholder="YouTube Link"><br><br>
+
+  <input type="text" id="file" placeholder="Model File Link"><br><br>
+
+  <button onclick="uploadModel()">Upload</button>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

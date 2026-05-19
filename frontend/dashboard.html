@@ -1,0 +1,9 @@
+<button onclick="logout()">Logout</button>
+
+<script>
+function logout() {
+  localStorage.removeItem("loggedIn");
+  alert("Logged out");
+  window.location.href = "login.html";
+}
+</script>

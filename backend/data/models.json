@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Beam Model",
+    "type": "free",
+    "thumbnail": "http://localhost:3000/assets/thumbnails/beam.jpg",
+    "video": "https://www.youtube.com/embed/VIDEO_ID",
+    "file": "http://localhost:3000/assets/models/beam.zip"
+  },
+  {
+    "name": "Column Model",
+    "type": "premium",
+    "thumbnail": "http://localhost:3000/assets/thumbnails/beam.jpg",
+    "video": "https://www.youtube.com/embed/VIDEO_ID",
+    "file": "http://localhost:3000/assets/models/beam.zip"
+  }
+]
